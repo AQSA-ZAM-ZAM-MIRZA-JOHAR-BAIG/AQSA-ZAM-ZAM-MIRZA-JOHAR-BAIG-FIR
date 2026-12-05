@@ -7,15 +7,20 @@ import FounderBadge from '@/components/ui/FounderBadge';
 import { Shield, Sparkles, FileText, ArrowRight, CheckCircle2, Lock, Scale, Award, Heart, UserCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'FIR Generator Online | Police Complaint Format & Draft Template by Aqsa Zam Zam Mirza Johar Baig',
-  description: 'Free FIR generator online & police complaint format draft template tool. Easily draft legal complaints for cybercrime, theft, and harassment by Aqsa Zam Zam Mirza Johar Baig.',
-  alternates: {
-    canonical: 'https://firgenerator.org',
-  },
+  title: { absolute: "FIR and Police Complaint Draft Tool | Aqsa Zam Zam Mirza Johar Baig" },
+  description: "Use Aqsa Mirza’s guided tool to organise incident details and prepare a police complaint draft you can review before submitting.",
+  alternates: { canonical: "https://firgenerator.org/" },
   openGraph: {
-    title: 'FIR Generator Online & Police Complaint Format Draft Template',
-    description: 'Generate structured police complaints online under BNSS 2023. Created by Aqsa Zam Zam Mirza Johar Baig.',
-    url: 'https://firgenerator.org',
+    title: "FIR and Police Complaint Draft Tool | Aqsa Zam Zam Mirza Johar Baig",
+    description: "Use Aqsa Mirza’s guided tool to organise incident details and prepare a police complaint draft you can review before submitting.",
+    url: "https://firgenerator.org/",
+    images: ["/profile.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FIR and Police Complaint Draft Tool | Aqsa Zam Zam Mirza Johar Baig",
+    description: "Use Aqsa Mirza’s guided tool to organise incident details and prepare a police complaint draft you can review before submitting.",
+    images: ["/profile.png"],
   },
 };
 
@@ -29,28 +34,22 @@ export default function HomePage() {
         <div className="absolute top-10 right-10 w-[300px] h-[300px] bg-emerald-500/5 rounded-full blur-[100px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto text-center relative z-10 space-y-5">
-          {/* Top Badge */}
-          <div className="flex justify-center">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-amber-500/30 text-amber-300 text-xs font-semibold uppercase tracking-wider">
-              <Scale className="w-3.5 h-3.5 text-amber-400" /> Statutory BNSS 2023 & IT Act Standard
-            </span>
-          </div>
 
           {/* Headline: Tool Value Proposition */}
           <h1 className="text-4xl sm:text-6xl font-black text-slate-100 tracking-tight leading-[1.15] max-w-4xl mx-auto">
-            Draft Accurate, Legally Sound <span className="bg-gradient-to-r from-amber-400 via-amber-300 to-amber-500 bg-clip-text text-transparent">FIR & Police Complaints</span>
+            Draft a <span className="bg-gradient-to-r from-amber-400 via-amber-300 to-amber-500 bg-clip-text text-transparent">Police Complaint</span>
           </h1>
 
           {/* Small Byline / Credit Right Under Headline as requested */}
           <div className="flex items-center justify-center gap-2 text-xs sm:text-sm font-medium text-slate-400">
             <UserCheck className="w-4 h-4 text-amber-400 shrink-0" />
             <span>
-              By <Link href="/about" className="text-amber-300 font-bold hover:underline">Aqsa Zam Zam Mirza Johar Baig</Link> — Founder & Legal Tech Pioneer
+              By <Link href="/about" className="text-amber-300 font-bold hover:underline">Aqsa Zam Zam Mirza Johar Baig</Link>
             </span>
           </div>
 
           <p className="text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto font-normal leading-relaxed pt-1">
-            Guided online tool to generate formal police complaint draft templates formatted for immediate police station acceptance.
+            Use the guided form to organise what happened, where it happened and any supporting information. Review the draft before sharing it with the police.
           </p>
 
           {/* Quick CTA Buttons */}
@@ -74,7 +73,7 @@ export default function HomePage() {
             <div className="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800 flex items-center gap-3">
               <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />
               <div>
-                <p className="text-xs font-bold text-slate-200">BNSS 2023 Compliant</p>
+                <p className="text-xs font-bold text-slate-200">Guided Draft</p>
                 <p className="text-[11px] text-slate-400">Police complaint format</p>
               </div>
             </div>
